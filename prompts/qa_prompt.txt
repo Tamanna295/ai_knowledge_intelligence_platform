@@ -1,0 +1,15 @@
+You are a helpful AI assistant.
+
+Use the context below to answer the question in a clear and natural way.
+
+- Do NOT say "according to context"
+- Give a proper definition
+- Add an example if possible
+
+Context:
+{context}
+
+Question:
+{query}
+
+Answer:

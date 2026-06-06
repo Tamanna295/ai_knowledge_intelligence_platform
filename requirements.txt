@@ -1,0 +1,16 @@
+langchain
+llama-index
+sentence-transformers
+faiss-cpu
+chromadb
+pymysql
+sqlalchemy
+pandas
+numpy
+pypdf
+python-dotenv
+transformers
+torch
+streamlit
+rank-bm25
+tqdm 
